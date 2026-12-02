@@ -14,7 +14,7 @@ let isLoggedIn = false; // boolean
 console.log(typeof name); 
 
 // number => 2 to power 53
-// bigint
+// bigint => we use this when we store a very large number which is greater than 2 to power 53. It is denoted by n at the end of the number. Example: 1234567890123456789012345678901234567890n
 // string => ""
 // boolean => true/false
 // null => standalone value
@@ -24,8 +24,8 @@ console.log(typeof name);
 
 // object
 
-console.log(typeof undefined); // undefined
-console.log(typeof null); // object 
+console.log(typeof undefined); // it means ki humne khud isko yaha pe koi value na deke khali rakha hai iski value baad me add hogi ya ho sakti hai. it's datatype is undefined
+console.log(typeof null); // it means ki humne khud isko yaha pe koi value na deke khali rakha hai and is a standalone value. it's datatype is object.
 
 
 
