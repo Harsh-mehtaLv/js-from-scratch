@@ -1,0 +1,48 @@
+// primitive datatpes
+//  7 types : String, Number, Boolearn, null(it means ek dumm khali), undefined, Symbol, BigInt
+
+// primitive type call by value hota hai. iska matlab ye hai ki jab hum primitive type ka variable ko dusre variable me assign karte ya copy karte hai to uska ek copy create hota hai. aur dono variable alag alag memory location pe store hote hai. isliye agar hum ek variable ki value ko change karte hai to dusre variable ki value pe koi effect nahi padta.
+
+const score = 100
+const scoreValue = 100.3
+
+const isLoggedIn = false
+const outsideTemp = null
+let userEmail;
+
+const id = Symbol('123')
+const anotherId = Symbol('123')
+
+console.log(id === anotherId);
+
+// const bigNumber = 3456543576654356754n
+
+
+
+// non-primitive datatypes -- inko reference datatypes bhi kaha jata hai
+// Array, Objects, Functions
+
+// ye vo values hai jinka humko ek reference milta hai. iska matlab ye hai ki jab hum non-primitive type ka variable ko dusre variable me assign karte ya copy karte hai to uska ek reference create hota hai. aur dono variable same memory location pe store hote hai. isliye agar hum ek variable ki value ko change karte hai to dusre variable ki value pe bhi effect padta hai.
+
+const heros = ["shaktiman", "naagraj", "doga"];
+let myObj = {
+    name: "hitesh",
+    age: 22,
+}
+
+const myFunction = function(){
+    console.log("Hello world");
+}
+
+console.log(typeof anotherId);
+
+// https://262.ecma-international.org/5.1/#sec-11.4.3
+
+// all non-primitive types ka retuen function hi aata hai iske return ko hum object function kehte hai.              
+
+
+
+
+
+// is js dynamic  or static type language hai?
+// js is a dynamic type language. iska matlab ye hai ki hum variable ko declare karte waqt uska datatype specify nahi karte hai. aur hum variable ki value ko change karte waqt uska datatype bhi change kar sakte hai. for example, agar humne ek variable ko number type ka value assign kiya hai to usko string type ka value bhi assign kar sakte hai. aur ye sab kuch runtime pe hota hai. isliye js ko dynamic type language kaha jata hai.
