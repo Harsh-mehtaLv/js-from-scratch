@@ -74,3 +74,9 @@ let myYobj = myXobj
 myYobj.age = 23
 console.log(myXobj);
 console.log(myYobj);
+
+
+
+/*
+stack me hame hamesha copy hi milta hai jiss se humara change original variable pe effect nahi dalta hai and heap me hamesha same value ka reference milta hai jiss se original variable ki value bhi change hoti hai.
+*/
