@@ -14,6 +14,7 @@ const id = Symbol('123')
 const anotherId = Symbol('123')
 
 console.log(id === anotherId);
+console.log(typeof anotherId);
 
 // const bigNumber = 3456543576654356754n
 
@@ -46,3 +47,30 @@ console.log(typeof anotherId);
 
 // is js dynamic  or static type language hai?
 // js is a dynamic type language. iska matlab ye hai ki hum variable ko declare karte waqt uska datatype specify nahi karte hai. aur hum variable ki value ko change karte waqt uska datatype bhi change kar sakte hai. for example, agar humne ek variable ko number type ka value assign kiya hai to usko string type ka value bhi assign kar sakte hai. aur ye sab kuch runtime pe hota hai. isliye js ko dynamic type language kaha jata hai.
+
+
+// +++++++++++++++++++++ how does memory works in js? +++++++++++++++++++++
+
+// ===================== stack and heap memory =====================
+
+// stack memoey primitive me use hoti hai. aur heap memory non-primitive me use hoti hai. stack memory me primitive type ki value store hoti hai. aur heap memory me non-primitive type ki value store hoti hai. 
+
+
+// sack memory me -- humne jo bhi variable diclare kiya hai uski ek copy milti hai. aur ye copy ek alag memory location pe store hoti hai. isliye agar hum ek variable ki value ko change karte hai to dusre variable ki value pe koi effect nahi padta.
+let myXname = "harshWebdev"
+let myYname = myXname
+myYname = "harshWebdev2"
+console.log(myXname);
+console.log(myYname);
+
+// heap memory me -- humne jo bhi variable diclare kiya hai uski ek reference milti hai. aur ye reference same memory location pe store hoti hai. isliye agar hum ek variable ki value ko change karte hai to dusre (original reference) variable ki value pe bhi effect padta hai and vo bhi chnage hoti hai.
+
+let myXobj = {
+    name: "harshWebdev",
+    age: 22,
+}
+
+let myYobj = myXobj
+myYobj.age = 23
+console.log(myXobj);
+console.log(myYobj);
