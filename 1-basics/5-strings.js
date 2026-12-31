@@ -105,3 +105,65 @@ console.log(`${fName} ${lName}`);
 console.log(`Hello, ${fName} ${lName}!`); 
 console.log(`Hello, ${fName} ${lName}!`.length); 
 console.log(`Length: ${fullName.length}`); 
+
+
+
+// -----------------
+
+// 1. trim() — Remove spaces from the start and end.
+// "  Rahul  ".trim(); // "Rahul"
+// Use: Clean up form inputs before saving them.
+
+// 2. toUpperCase() — Convert text to uppercase.
+// "hello".toUpperCase(); // "HELLO"
+// Use: Display a product code in uppercase.
+
+// 3. toLowerCase() — Convert text to lowercase.
+// "JavaScript".toLowerCase(); // "javascript"
+// Use: Make search case-insensitive.
+
+// 4. includes() — Check whether a string contains some text.
+// "JavaScript".includes("Script"); // true
+// Use: Find products that match a search term.
+
+// 5. slice() — Extract part of a string. The end index is excluded.
+// "JavaScript".slice(0, 4); // "Java"
+// Use: Shorten a blog description for a preview.
+
+// 6. split() — Split a string into an array.
+// "HTML,CSS,JavaScript".split(","); // ["HTML", "CSS", "JavaScript"]
+// Use: Turn comma-separated tags into an array.
+
+// 7. replace() — Replace the first match when searching for a string.
+// "hello world".replace("world", "JavaScript"); // "hello JavaScript"
+// Use: Update a single piece of text.
+
+// 8. replaceAll() — Replace every match.
+// "hello hello".replaceAll("hello", "hi"); // "hi hi"
+// Use: Replace spaces with hyphens when building a URL slug.
+
+// 9. startsWith() — Check whether a string starts with given text.
+// "https://example.com".startsWith("https://"); // true
+// Use: Check whether a URL uses HTTPS.
+
+// 10. endsWith() — Check whether a string ends with given text.
+// "photo.jpg".endsWith(".jpg"); // true
+// Use: Check a filename's extension.
+
+// 11. indexOf() — Find the first match's position, or return -1.
+// "Hello World".indexOf("World"); // 6
+// Use: Find where a word starts in a string.
+
+// 12. match() — Extract text that matches a regular expression.
+// "Order 123 and 456".match(/\d+/g); // ["123", "456"]
+// Use: Extract numbers from text.
+
+// 13. test() — Check whether text matches a regular expression.
+// /^[a-z0-9]+$/.test("rahul123"); // true
+// Use: Check a username's format.
+// Note: test() is a RegExp method, not a string method.
+
+// 14. length — Get the string's length.
+// "Hello".length; // 5
+// Use: Check an input's character limit.
+// Note: length is a property, not a method.
