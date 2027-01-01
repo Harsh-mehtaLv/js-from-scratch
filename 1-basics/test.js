@@ -44,4 +44,3 @@ const max = 20
 
 console.log(Math.floor(Math.random() * (max - min + 1)) + min) // yaha humne math.random() ko multiply kr diya with min -(minus) max and + 1(taki 0 aa aye) so iss se max 20 se min 10 minus ho gaya and 10 aaya and humne +min add kiya taki min value 10 se kam na ho. and we wraped it in flor() taki hamesha ek hi humber aaye like 2 or 4 not like 3.8484 or 9.9827
 
-// 
